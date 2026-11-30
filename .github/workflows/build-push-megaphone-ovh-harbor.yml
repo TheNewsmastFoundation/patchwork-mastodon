@@ -8,7 +8,7 @@ on:
 env:
   HARBOR_REGISTRY: 44eda7q3.gra7.container-registry.ovh.net
   HARBOR_PROJECT: megaphone
-  HARBOR_USERNAME: robot$megaphone
+  HARBOR_USERNAME: robot$megaphone+megaphone
   COMPOSE_FILE: docker-compose.megaphone.ovh.yml
   WEB_IMAGE_TAG: web-${{ github.sha }}
   STREAMING_IMAGE_TAG: streaming-${{ github.sha }}
