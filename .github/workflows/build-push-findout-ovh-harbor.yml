@@ -13,7 +13,7 @@ on:
 env:
   HARBOR_REGISTRY: 17559c34.c1.bhs5.container-registry.ovh.net
   HARBOR_PROJECT: findout
-  HARBOR_USERNAME: robot$findout
+  HARBOR_USERNAME: robot$findout+findout
   # Not named COMPOSE_FILE on purpose: docker compose reads that variable itself and would ignore docker-compose.yml
   COMPOSE_SOURCE_FILE: docker-compose.findout.ovh.yml
   WEB_IMAGE_TAG: web-${{ github.sha }}
