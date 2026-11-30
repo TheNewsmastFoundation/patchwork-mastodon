@@ -8,7 +8,7 @@ on:
 env:
   HARBOR_REGISTRY: jo20b4yo.c1.bhs5.container-registry.ovh.net
   HARBOR_PROJECT: xemele
-  HARBOR_USERNAME: robot$xemele
+  HARBOR_USERNAME: robot$xemele+xemele
   COMPOSE_FILE: docker-compose.xemele.ovh.yml
   WEB_IMAGE_TAG: web-${{ github.sha }}
   STREAMING_IMAGE_TAG: streaming-${{ github.sha }}
